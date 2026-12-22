@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "flyspeed",
+  "version": "${version}",
+  "name": "Fly Speed",
+  "description": "Change your creative and spectator fly speed with keys. Your speed is remembered.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/flyspeed/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.flyspeed.FlySpeedClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
